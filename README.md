@@ -5,3 +5,5 @@
  Instrucciones: (ejemplo)
  
  ```install npm```
+
+Sistema de registro 2 
